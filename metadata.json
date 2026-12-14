@@ -1,0 +1,6 @@
+{
+  "name": "Uai Tchê Park",
+  "description": "Pizzaria, churrascaria e parque infantil em Montes Claros. Peça pelo app e finalize pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

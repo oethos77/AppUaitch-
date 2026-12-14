@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Uai Tchê Park">
+  <rect width="512" height="512" rx="112" fill="#E31837" />
+  <circle cx="256" cy="256" r="158" fill="#F8FAFC" />
+  <path d="M256 132 L352 324 Q256 364 160 324 Z" fill="#E31837" />
+  <path d="M174 316 Q256 346 338 316 L352 324 Q256 364 160 324 Z" fill="#0F172A" opacity="0.2" />
+  <circle cx="256" cy="228" r="18" fill="#F8FAFC" />
+  <circle cx="222" cy="284" r="16" fill="#F8FAFC" />
+  <circle cx="290" cy="288" r="16" fill="#F8FAFC" />
+</svg>

@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand Core — Branco Gelo (#F8FAFC) & Vermelho Pepperoni (#E31837) */
+  --background: 210 40% 98%;          /* #F8FAFC */
+  --foreground: 222 47% 11%;          /* #0F172A */
+  --card: 0 0% 100%;                  /* #FFFFFF */
+  --card-foreground: 222 47% 11%;
+  --surface: 210 38% 95%;             /* #EEF3F8 */
+  --surface-strong: 214 32% 91%;      /* #E2E8F0 */
+
+  --primary: 351 81% 49%;             /* #E31837 */
+  --primary-hover: 351 82% 42%;       /* #C4122E */
+  --primary-soft: 351 88% 96%;        /* #FDECEE */
+  --primary-foreground: 210 40% 98%;  /* #F8FAFC */
+
+  --muted-foreground: 215 16% 42%;    /* #5B6B82 */
+  --border: 214 32% 90%;              /* #DEE5EE */
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Raleway', system-ui, -apple-system, sans-serif;
+}
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-surface: hsl(var(--surface));
+  --color-surface-strong: hsl(var(--surface-strong));
+  --color-primary: hsl(var(--primary));
+  --color-primary-hover: hsl(var(--primary-hover));
+  --color-primary-soft: hsl(var(--primary-soft));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-border: hsl(var(--border));
+  --font-display: var(--font-display);
+  --font-sans: var(--font-body);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  background-color: hsl(222 47% 8%);
+  color: hsl(var(--foreground));
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly for horizontal category chips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Soft native card shadow */
+.card-shadow {
+  box-shadow: 0 8px 24px -12px rgba(15, 23, 42, 0.14), 0 2px 6px -2px rgba(15, 23, 42, 0.05);
+}
+
+.card-shadow-strong {
+  box-shadow: 0 14px 34px -14px rgba(15, 23, 42, 0.22), 0 4px 10px -4px rgba(15, 23, 42, 0.08);
+}
+
+/* Safe area padding helpers */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
